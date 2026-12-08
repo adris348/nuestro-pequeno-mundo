@@ -1,0 +1,77 @@
+
+.love-letters {
+    background: #f3eadc;
+    padding: 45px 20px;
+    text-align: center;
+    color: #672d38;
+}
+
+.love-letters h2 {
+    font-family: "Times New Roman", serif;
+    font-size: 32px;
+    font-style: italic;
+}
+
+.letters-subtitle {
+    letter-spacing: 3px;
+    font-size: 11px;
+    margin-bottom: 30px;
+}
+
+.letters-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    max-width: 650px;
+    margin: auto;
+}
+
+.letter {
+    position: relative;
+    min-height: 115px;
+    background: #873d49;
+    color: #f5eadc;
+    border: 1px solid #b78c70;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: "Times New Roman", serif;
+    overflow: hidden;
+    padding: 12px;
+    transition: transform .3s;
+}
+
+.letter:hover {
+    transform: translateY(-5px);
+}
+
+.letter .envelope-icon {
+    display: block;
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.letter .reason {
+    display: none;
+    font-size: 15px;
+    line-height: 1.5;
+    font-style: italic;
+}
+
+.letter.open .envelope-icon {
+    display: none;
+}
+
+.letter.open .reason {
+    display: block;
+}
+
+.letter.open {
+    background: #f5eee4;
+    color: #672d38;
+}
+
+@media (max-width: 450px) {
+    .letters-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
